@@ -7,6 +7,7 @@ import { ThemeProvider, useTheme } from "./context/ThemeContext";
 import { Toaster } from "./components/ui/sonner";
 import ConnectionBadge from "./components/ConnectionBadge";
 import Login from "./pages/Login";
+import Adeguinha from "./pages/Adeguinha";
 import Dashboard from "./pages/Dashboard";
 import Balcao from "./pages/Balcao";
 import OrderDetail from "./pages/OrderDetail";
@@ -180,6 +181,7 @@ export default function App() {
           <Route path="/reservar" element={<ReservasPublicas />} />
           <Route path="/" element={<Navigate to="/dashboard" replace />} />
           <Route path="/dashboard" element={<Protected><Dashboard /></Protected>} />
+          <Route path="/adeguinha" element={<Protected><Adeguinha /></Protected>} />
           <Route path="/balcao" element={<Protected><Balcao /></Protected>} />
           <Route path="/comanda/:orderId" element={<Protected><OrderDetail /></Protected>} />
           <Route path="/bar" element={<Protected><BarPanel /></Protected>} />

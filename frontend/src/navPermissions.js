@@ -18,6 +18,7 @@ export const NAV_ITEMS = [
   { to: "/funcionarios", label: "Funcionários", icon: "Users", perm: "funcionarios" },
   { to: "/relatorios", label: "Relatórios", icon: "FileText", perm: "relatorios" },
   { to: "/auditoria", label: "Auditoria", icon: "History", perm: "auditoria" },
+  { to: "/adeguinha", label: "Adeguinha D’Lotus", icon: "Package", perm: "adeguinha" },
   { to: "/configuracoes", label: "Configurações", icon: "Settings2", perm: "configuracoes" },
 ];
 export const EXTRA_PERMISSIONS = ["estoque_bar", "estoque_rosh", "mesas", "venda_rapida", "fechamento", "portaria_caixa", "portaria_config"];
