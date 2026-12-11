@@ -7,11 +7,11 @@ import { ThemeProvider, useTheme } from "./context/ThemeContext";
 import { Toaster } from "./components/ui/sonner";
 import ConnectionBadge from "./components/ConnectionBadge";
 import Login from "./pages/Login";
-import Adeguinha from "./pages/Adeguinha";
 import Dashboard from "./pages/Dashboard";
 import Balcao from "./pages/Balcao";
 import OrderDetail from "./pages/OrderDetail";
 import ProductsAdmin from "./pages/ProductsAdmin";
+import AdeguinhaDLotus from "./pages/AdeguinhaDLotus";
 import PrintersAdmin from "./pages/PrintersAdmin";
 import Employees from "./pages/Employees";
 import BarPanel from "./pages/BarPanel";
@@ -30,9 +30,9 @@ import ReservasPublicas from "./pages/ReservasPublicas";
 import AgendaDLotus from "./pages/AgendaDLotus";
 import VendasPrazo from "./pages/VendasPrazo";
 import PagasFuncionarios from "./pages/PagasFuncionarios";
-import { LayoutDashboard, Beer, Flame, CreditCard, Users, Settings, Printer, FileText, LogOut, ClipboardList, History, UtensilsCrossed, DoorOpen, TrendingUp, Settings2, CalendarCheck, Package, WalletCards, Bot } from "lucide-react";
+import { LayoutDashboard, Beer, Flame, CreditCard, Users, Settings, Printer, FileText, LogOut, ClipboardList, History, UtensilsCrossed, DoorOpen, TrendingUp, Settings2, CalendarCheck, Package, WalletCards, Bot, Store } from "lucide-react";
 
-const ICONS = { LayoutDashboard, Beer, Flame, CreditCard, Users, Settings, Printer, FileText, LogOut, ClipboardList, History, UtensilsCrossed, DoorOpen, TrendingUp, Settings2, CalendarCheck, Package, WalletCards, Bot };
+const ICONS = { LayoutDashboard, Beer, Flame, CreditCard, Users, Settings, Printer, FileText, LogOut, ClipboardList, History, UtensilsCrossed, DoorOpen, TrendingUp, Settings2, CalendarCheck, Package, WalletCards, Bot, Store };
 const navItems = NAV_ITEMS.map(item => ({ ...item, icon: ICONS[item.icon] }));
 
 // Página inicial de acordo com as permissões reais do usuário.
@@ -181,7 +181,6 @@ export default function App() {
           <Route path="/reservar" element={<ReservasPublicas />} />
           <Route path="/" element={<Navigate to="/dashboard" replace />} />
           <Route path="/dashboard" element={<Protected><Dashboard /></Protected>} />
-          <Route path="/adeguinha" element={<Protected><Adeguinha /></Protected>} />
           <Route path="/balcao" element={<Protected><Balcao /></Protected>} />
           <Route path="/comanda/:orderId" element={<Protected><OrderDetail /></Protected>} />
           <Route path="/bar" element={<Protected><BarPanel /></Protected>} />
@@ -189,6 +188,7 @@ export default function App() {
           <Route path="/rosh" element={<Protected><RoshPanel /></Protected>} />
           <Route path="/caixa" element={<Protected><CaixaPanel /></Protected>} />
           <Route path="/compras" element={<Protected><ComprasEstoque /></Protected>} />
+          <Route path="/adeguinha" element={<Protected><AdeguinhaDLotus /></Protected>} />
           <Route path="/produtos" element={<Protected><ProductsAdmin /></Protected>} />
           <Route path="/impressoras" element={<Protected><PrintersAdmin /></Protected>} />
           <Route path="/funcionarios" element={<Protected><Employees /></Protected>} />

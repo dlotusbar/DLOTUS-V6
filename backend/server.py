@@ -76,11 +76,10 @@ def create_token(user_id: str, username: str, role: str) -> str:
 
 
 ALL_PERMISSIONS = [
-    "adeguinha",
     "mesas", "venda", "venda_rapida", "produtos", "estoque", "caixa",
     "fechamento", "dashboard", "relatorios", "funcionarios", "bar", "rosh",
     "impressoras", "auditoria", "portaria", "portaria_caixa", "portaria_config",
-    "configuracoes", "reservas", "suposto_ganho", "pagas_funcionarios", "vendas_prazo", "agenda", "compras", "estoque_bar", "estoque_rosh", "estoque_cozinha", "estoque_doce",
+    "configuracoes", "reservas", "suposto_ganho", "pagas_funcionarios", "vendas_prazo", "agenda", "compras", "estoque_bar", "estoque_rosh", "estoque_cozinha", "estoque_doce", "adeguinha",
 ]
 
 
@@ -4157,8 +4156,8 @@ async def prazo_receber(cid: str, data: PrazoRecebimentoIn, user: dict = Depends
     return {"ok": True, "recebimento": registro, "aviso": "Baixa registrada somente em Contas a Receber; conferir caixa manualmente nesta etapa."}
 
 
-from adeguinha import install as install_adeguinha
-install_adeguinha(api, db, require_perm)
+from adeguinha_module import criar_rotas_adeguinha
+api.include_router(criar_rotas_adeguinha(db, require_perm))
 app.include_router(api)
 app.add_middleware(
     CORSMiddleware,

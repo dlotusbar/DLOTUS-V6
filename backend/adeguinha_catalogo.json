@@ -1,0 +1,704 @@
+[
+  {
+    "categoria": "Tabacaria",
+    "nome": "Ziggy",
+    "preco_compra_referencia": 77,
+    "unidade_compra": "unidade",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Strong Mint",
+    "preco_compra_referencia": 70,
+    "unidade_compra": "unidade",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Rainbow 1 kg",
+    "preco_compra_referencia": 265,
+    "unidade_compra": "unidade",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Alumínio c/500",
+    "preco_compra_referencia": 85,
+    "unidade_compra": "pacote",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Alumínio c/50",
+    "preco_compra_referencia": 9,
+    "unidade_compra": "pacote",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Abafador",
+    "preco_compra_referencia": 13,
+    "unidade_compra": "unidade",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Rosh",
+    "preco_compra_referencia": 5,
+    "unidade_compra": "unidade",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Fumax 1 kg",
+    "preco_compra_referencia": 280,
+    "unidade_compra": "unidade",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Carvão Fumeta",
+    "preco_compra_referencia": 150,
+    "unidade_compra": "unidade",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Seda Zomo Marrom",
+    "preco_compra_referencia": 45,
+    "unidade_compra": "unidade",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Kit Silicone",
+    "preco_compra_referencia": 20,
+    "unidade_compra": "unidade",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Rothmans",
+    "preco_compra_referencia": 114,
+    "unidade_compra": "pacote",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Marlboro Ice",
+    "preco_compra_referencia": 150,
+    "unidade_compra": "pacote",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Marlboro Melancia",
+    "preco_compra_referencia": 153,
+    "unidade_compra": "pacote",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Marlboro Red",
+    "preco_compra_referencia": 150,
+    "unidade_compra": "pacote",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Carlton",
+    "preco_compra_referencia": 152,
+    "unidade_compra": "pacote",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Eight",
+    "preco_compra_referencia": 42,
+    "unidade_compra": "pacote",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Gudang Cravo",
+    "preco_compra_referencia": 185,
+    "unidade_compra": "pacote",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Isqueiro simples",
+    "preco_compra_referencia": 35,
+    "unidade_compra": "pacote",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Tabaco bolado",
+    "preco_compra_referencia": 90,
+    "unidade_compra": "pacote",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Tabacaria",
+    "nome": "Vaso transparente",
+    "preco_compra_referencia": 12,
+    "unidade_compra": "unidade",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Whisky",
+    "nome": "Black Label",
+    "preco_compra_referencia": 110,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Whisky",
+    "nome": "Jack Daniel’s tradicional",
+    "preco_compra_referencia": 97,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Whisky",
+    "nome": "Jack Maçã",
+    "preco_compra_referencia": 105,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Whisky",
+    "nome": "Jack Mel",
+    "preco_compra_referencia": 105,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Whisky",
+    "nome": "Jack Fire",
+    "preco_compra_referencia": 105,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Whisky",
+    "nome": "Ballantine’s",
+    "preco_compra_referencia": 55,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Whisky",
+    "nome": "Buchanan’s",
+    "preco_compra_referencia": 130,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Whisky",
+    "nome": "Old Parr",
+    "preco_compra_referencia": 107,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Whisky",
+    "nome": "Chivas",
+    "preco_compra_referencia": 100,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Whisky",
+    "nome": "Red Label",
+    "preco_compra_referencia": 66,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Whisky",
+    "nome": "Green Label",
+    "preco_compra_referencia": 93,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Whisky",
+    "nome": "Passport",
+    "preco_compra_referencia": 35,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Gin",
+    "nome": "Tanqueray tradicional",
+    "preco_compra_referencia": 72,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Gin",
+    "nome": "Beefeater tradicional",
+    "preco_compra_referencia": 67,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Gin",
+    "nome": "Beefeater Pink",
+    "preco_compra_referencia": 70,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Gin",
+    "nome": "Gordon’s",
+    "preco_compra_referencia": 40,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Gin",
+    "nome": "Invictus Melancia",
+    "preco_compra_referencia": 66,
+    "unidade_compra": "caixa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Gin",
+    "nome": "Invictus Tropical",
+    "preco_compra_referencia": 66,
+    "unidade_compra": "caixa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Gin",
+    "nome": "Gin Pêssego",
+    "preco_compra_referencia": 66,
+    "unidade_compra": "caixa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Gin",
+    "nome": "Gin Melancia",
+    "preco_compra_referencia": 66,
+    "unidade_compra": "caixa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Vodka",
+    "nome": "Absolut",
+    "preco_compra_referencia": 58,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Vodka",
+    "nome": "Cîroc Red",
+    "preco_compra_referencia": 130,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Vodka",
+    "nome": "Cîroc tradicional",
+    "preco_compra_referencia": 130,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Vodka",
+    "nome": "Grey Goose",
+    "preco_compra_referencia": 100,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Cerveja",
+    "nome": "Original",
+    "preco_compra_referencia": 45,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Cerveja",
+    "nome": "Amstel",
+    "preco_compra_referencia": 31,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Cerveja",
+    "nome": "Heineken",
+    "preco_compra_referencia": 28.5,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Cerveja",
+    "nome": "Skol",
+    "preco_compra_referencia": 35,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Cerveja",
+    "nome": "Corona",
+    "preco_compra_referencia": 148,
+    "unidade_compra": "caixa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Cerveja",
+    "nome": "Stella",
+    "preco_compra_referencia": 35,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Energético",
+    "nome": "Red Bull tradicional",
+    "preco_compra_referencia": 200,
+    "unidade_compra": "caixa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Energético",
+    "nome": "Red Bull Melancia",
+    "preco_compra_referencia": 200,
+    "unidade_compra": "caixa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Energético",
+    "nome": "Red Bull Tropical",
+    "preco_compra_referencia": 187,
+    "unidade_compra": "caixa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Energético",
+    "nome": "Red Bull Açaí",
+    "preco_compra_referencia": 215,
+    "unidade_compra": "caixa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Energético",
+    "nome": "Red Bull Pêssego",
+    "preco_compra_referencia": 195,
+    "unidade_compra": "caixa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Energético",
+    "nome": "Red Bull Sugarfree",
+    "preco_compra_referencia": 29,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Energético",
+    "nome": "Monster tradicional",
+    "preco_compra_referencia": 53,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Energético",
+    "nome": "Monster Mango",
+    "preco_compra_referencia": 53,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Energético",
+    "nome": "Voltz Melancia",
+    "preco_compra_referencia": 29,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Energético",
+    "nome": "Voltz Tropical",
+    "preco_compra_referencia": 29,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Energético",
+    "nome": "Voltz Maçã",
+    "preco_compra_referencia": 29,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Energético",
+    "nome": "Voltz Verde",
+    "preco_compra_referencia": 29,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Refrigerante",
+    "nome": "Coca-Cola lata",
+    "preco_compra_referencia": 39,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Refrigerante",
+    "nome": "Coca-Cola Zero lata",
+    "preco_compra_referencia": 39,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Refrigerante",
+    "nome": "Coca-Cola 2 litros",
+    "preco_compra_referencia": 57,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Refrigerante",
+    "nome": "Coca-Cola retornável",
+    "preco_compra_referencia": 65,
+    "unidade_compra": "caixa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Refrigerante",
+    "nome": "Guaraná",
+    "preco_compra_referencia": 35,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Refrigerante",
+    "nome": "Fanta Laranja",
+    "preco_compra_referencia": 37.5,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Refrigerante",
+    "nome": "Fanta Uva",
+    "preco_compra_referencia": 37.5,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Refrigerante",
+    "nome": "Sprite lata",
+    "preco_compra_referencia": 38,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Refrigerante",
+    "nome": "Água sem gás",
+    "preco_compra_referencia": 18,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Refrigerante",
+    "nome": "Água com gás",
+    "preco_compra_referencia": 17.5,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Outros",
+    "nome": "Licor 43",
+    "preco_compra_referencia": 100,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Outros",
+    "nome": "Pitu",
+    "preco_compra_referencia": 55,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Outros",
+    "nome": "Dreher",
+    "preco_compra_referencia": 18,
+    "unidade_compra": "garrafa",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Outros",
+    "nome": "Skol Beats",
+    "preco_compra_referencia": 125,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  },
+  {
+    "categoria": "Outros",
+    "nome": "Ice",
+    "preco_compra_referencia": 110,
+    "unidade_compra": "fardo",
+    "preco_venda": "",
+    "estoque_atual": "",
+    "observacao": "Conferir unidade/embalagem e custo antes de importar; valores extraídos de fotos de pedidos."
+  }
+]

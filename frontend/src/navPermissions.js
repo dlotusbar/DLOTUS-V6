@@ -13,12 +13,12 @@ export const NAV_ITEMS = [
   { to: "/bar", label: "Bar", icon: "Beer", perm: "bar" },
   { to: "/rosh", label: "Rosh", icon: "Flame", perm: "rosh" },
   { to: "/compras", label: "Estoque / Compras", icon: "Package", perm: "compras" },
+  { to: "/adeguinha", label: "Adeguinha D’Lotus", icon: "Store", perm: "adeguinha" },
   { to: "/produtos", label: "Produtos", icon: "UtensilsCrossed", perm: "produtos" },
   { to: "/impressoras", label: "Impressoras", icon: "Printer", perm: "impressoras" },
   { to: "/funcionarios", label: "Funcionários", icon: "Users", perm: "funcionarios" },
   { to: "/relatorios", label: "Relatórios", icon: "FileText", perm: "relatorios" },
   { to: "/auditoria", label: "Auditoria", icon: "History", perm: "auditoria" },
-  { to: "/adeguinha", label: "Adeguinha D’Lotus", icon: "Package", perm: "adeguinha" },
   { to: "/configuracoes", label: "Configurações", icon: "Settings2", perm: "configuracoes" },
 ];
 export const EXTRA_PERMISSIONS = ["estoque_bar", "estoque_rosh", "mesas", "venda_rapida", "fechamento", "portaria_caixa", "portaria_config"];
